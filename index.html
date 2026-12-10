@@ -35,48 +35,105 @@
             </section>
             <section id="contact">
                 <h2>Contact me</h2>
-                <form action="/contact" method="POST">
+                <form action="/contact" method="POST" id="contact-form" autocomplete="on" enctype="multipart/form-data">
                     <fieldset>
                         <legend>Your details</legend>
                         <div>
-                            <label for="name">Your name</label>
-                            <input type="text" id="name" name="name" required minlength="3">
+                            <label for="fullname">Full name</label>
+                            <input type="text" name="fullname" id="fullname"  placeholder="Ammar Algaithy" minlength="2" maxlength="50" autocomplete="name" required autofocus>
                         </div>
                         <div>
-                            <label for="email">Your email</label>
-                            <input type="email" id="email" name="email" required>
+                            <label for="email">Email</label>
+                            <input type="email" name="email" id="email" placeholder="you@example.com" autocomplete="email" required>
+                        </div>
+                        <div> 
+                            <label for="phone_number">Phone number</label>
+                            <input type="tel" name="phone_number" id="phone_number" placeholder="(123) 456-7890" autocomplete="tel" required>
+                        </div>
+                        <div>
+                            <label for="portfolio_url">Website URL</label>
+                            <input type="url" id="portfolio_url" name="portfolio_url" placeholder="https://yoursite.com" autocomplete="url">
                         </div>
                     </fieldset>
                     <fieldset>
-                        <legend>Reason</legend>
-                        <div>
-                            <label for="job">
-                                <input type="radio" name="reason" id="job" value="job" checked>
-                                Job
-                            </label>
-                        </div>
-                        <div>
-                            <label for="project">
-                                <input type="radio" name="reason" id="project" value="project">
-                                Project
-                            </label>
-                        </div>
-                        <div>
-                            <label for="other">
-                                <input type="radio" name="reason" id="other" value="other">
-                                Other
-                            </label>
-                        </div>
+                        <legend>Who Are you?</legend>
+                        <input type="radio" id="role_parent" name="role" value="parent" required>
+                        <label for="role_parent">Parent</label>
+                        <input type="radio" id="role_student" name="role" value="student">
+                        <label for="role_student">Student</label>
+                        <input type="radio" id="role_teacher" name="role" value="teacher">
+                        <label for="role_teacher">Teacher</label>
+                    </fieldset>
+                    <fieldset>
+                        <legend>Best way to reach you?</legend>
+                        <input type="checkbox" id="contact_methods_text_message" name="contact_methods" value="text_message">
+                        <label for="contact_methods_text_message">Text message</label>
+                        <input type="checkbox" id="contact_methods_email" name="contact_methods" value="email">
+                        <label for="contact_methods_email">Email</label>
+                        <input type="checkbox" id="contact_methods_phone_call" name="contact_methods" value="phone_call">
+                        <label for="contact_methods_phone_call">Phone call</label>
                     </fieldset>
                     <div>
-                        <label for="message">Message</label>
-                        <textarea id="message" name="message" rows="5" required maxlength="500"></textarea>
+                        <input type="checkbox" id="agree_contact" name="agree_contact" value="yes" required>
+                        <label for="agree_contact">I agree to be contacted by the school</label>
                     </div>
                     <div>
-                        <input type="checkbox" name="get-copy" id="get-copy">
-                        <label for="get-copy">Send me a copy</label>
+                        <label for="student_grade">Student's Grade</label>
+
+                        <select id="student_grade" name="student_grade" required>
+                            <option value="">Choose a grade</option>
+
+                            <optgroup label="Elementary">
+                                <option value="grade_1">Grade 1</option>
+                                <option value="grade_2">Grade 2</option>
+                                <option value="grade_3">Grade 3</option>
+                                <option value="grade_4">Grade 4</option>
+                                <option value="grade_5">Grade 5</option>
+                            </optgroup>
+
+                            <optgroup label="Middle">
+                                <option value="grade_6">Grade 6</option>
+                                <option value="grade_7">Grade 7</option>
+                                <option value="grade_8">Grade 8</option>
+                            </optgroup>
+
+                            <optgroup label="High">
+                                <option value="grade_9">Grade 9</option>
+                                <option value="grade_10">Grade 10</option>
+                                <option value="grade_11">Grade 11</option>
+                                <option value="grade_12">Grade 12</option>
+                            </optgroup>
+                        </select>
                     </div>
-                    <button type="submit">Send</button>
+                    <div>
+                        <label for="message">Your message ...</label>
+                        <textarea id="message" name="message" rows="5" minlength="10" maxlength="1000" placeholder="Hello, I would like to discuss my child's recent grades and schedule a meeting." required></textarea>
+                    </div>
+                    <div>
+                        <label for="attachments">
+                            Attach Documents (optional, PDF or images, max 5 MB each)
+                        </label>
+
+                        <input
+                            type="file"
+                            id="attachments"
+                            name="attachments"
+                            accept=".pdf,image/*"
+                            multiple
+                        >
+                    </div>
+                    <div>
+                        <button type="submit">
+                            Send Message
+                        </button>
+
+                        <button
+                            type="submit"
+                            formaction="/contact/draft"
+                            formnovalidate>
+                            Save Draft
+                        </button>
+                    </div>
                 </form>
             </section>
         </main>
