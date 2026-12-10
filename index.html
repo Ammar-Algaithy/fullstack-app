@@ -1,146 +1,148 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <title>Ammar Algaithy | Full Stack Developer</title>
-    </head>
-    <body>
-        <header>
-            <img src="https://github.com/Ammar-Algaithy.png" alt="Ammar Algaithy's GitHub profile photo"> 
-            <h1>Ammar's Page</h1>
-            <p>I am learning full stack development.</p>
-            <nav>
-                <a href="#skills">Skills</a>
-                <a href="#goals">Goals</a>
-                <a href="#github">GitHub</a>
-                <a href="#contact">Contact</a>
-            </nav>
-        </header>
-        <main>
-            <section id="skills">
-                <h2>My Skills</h2>
-                <ul>
-                    <li>Team Player</li>
-                    <li>Python</li>
-                    <li>SQL</li>
-                </ul>
-            </section>
-            <section id="goals">
-                <h2>My Goals</h2>
-                <ol>
-                    <li>Learn HTML</li>
-                    <li>Learn CSS</li>
-                    <li>Become <strong>full</strong> stack developer</li>
-                </ol>
-            </section>
-            <section id="contact">
-                <h2>Contact me</h2>
-                <form action="/contact" method="POST" id="contact-form" autocomplete="on" enctype="multipart/form-data">
-                    <fieldset>
-                        <legend>Your details</legend>
-                        <div>
-                            <label for="fullname">Full name</label>
-                            <input type="text" name="fullname" id="fullname"  placeholder="Ammar Algaithy" minlength="2" maxlength="50" autocomplete="name" required autofocus>
-                        </div>
-                        <div>
-                            <label for="email">Email</label>
-                            <input type="email" name="email" id="email" placeholder="you@example.com" autocomplete="email" required>
-                        </div>
-                        <div> 
-                            <label for="phone_number">Phone number</label>
-                            <input type="tel" name="phone_number" id="phone_number" placeholder="(123) 456-7890" autocomplete="tel" required>
-                        </div>
-                        <div>
-                            <label for="portfolio_url">Website URL</label>
-                            <input type="url" id="portfolio_url" name="portfolio_url" placeholder="https://yoursite.com" autocomplete="url">
-                        </div>
-                    </fieldset>
-                    <fieldset>
-                        <legend>Who Are you?</legend>
-                        <input type="radio" id="role_parent" name="role" value="parent" required>
-                        <label for="role_parent">Parent</label>
-                        <input type="radio" id="role_student" name="role" value="student">
-                        <label for="role_student">Student</label>
-                        <input type="radio" id="role_teacher" name="role" value="teacher">
-                        <label for="role_teacher">Teacher</label>
-                    </fieldset>
-                    <fieldset>
-                        <legend>Best way to reach you?</legend>
-                        <input type="checkbox" id="contact_methods_text_message" name="contact_methods" value="text_message">
-                        <label for="contact_methods_text_message">Text message</label>
-                        <input type="checkbox" id="contact_methods_email" name="contact_methods" value="email">
-                        <label for="contact_methods_email">Email</label>
-                        <input type="checkbox" id="contact_methods_phone_call" name="contact_methods" value="phone_call">
-                        <label for="contact_methods_phone_call">Phone call</label>
-                    </fieldset>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClassBridge | One place for teachers, students and parents</title>
+</head>
+<body>
+    <header>
+        <h1>ClassBridge</h1>
+        <p>One place for teachers, students and parents to stay on the same page.</p>
+        <nav>
+            <a href="#features">Features</a>
+            <a href="#who">Who it's for</a>
+            <a href="#how">How it works</a>
+            <a href="about.html">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+ 
+    <main>
+        <section id="features">
+            <h2>Everything a school day needs</h2>
+            <ul>
+                <li><strong>Grades and assignments</strong> in one clear view</li>
+                <li><strong>Attendance</strong> updates the same day</li>
+                <li><strong>Messages</strong> between teachers and parents</li>
+                <li><strong>AI summaries</strong> of each student's week, in plain words</li>
+            </ul>
+        </section>
+ 
+        <section id="who">
+            <h2>Who it's for</h2>
+            <h3>Teachers</h3>
+            <p>Post grades and homework once, and every parent sees it.</p>
+            <h3>Students</h3>
+            <p>See what's due, what's graded, and what to work on next.</p>
+            <h3>Parents</h3>
+            <p>Know how your child is doing, <em>without waiting for report cards</em>. You see only your own child, always.</p>
+        </section>
+ 
+        <section id="how">
+            <h2>How it works</h2>
+            <ol>
+                <li>The school creates accounts for its teachers</li>
+                <li>Teachers add their classes and students</li>
+                <li>Parents get an invite and link to their child</li>
+                <li>Everyone sees the updates that matter to them</li>
+            </ol>
+        </section>
+ 
+        <section id="contact">
+            <h2>Contact the ClassBridge team</h2>
+            <form action="/contact" method="POST" id="contact-form" autocomplete="on" enctype="multipart/form-data">
+                <fieldset>
+                    <legend>Your details</legend>
                     <div>
-                        <input type="checkbox" id="agree_contact" name="agree_contact" value="yes" required>
-                        <label for="agree_contact">I agree to be contacted by the school</label>
+                        <label for="fullname">Full name</label>
+                        <input type="text" name="fullname" id="fullname" placeholder="Jane Smith" minlength="2" maxlength="50" autocomplete="name" required autofocus>
                     </div>
                     <div>
-                        <label for="student_grade">Student's Grade</label>
-
-                        <select id="student_grade" name="student_grade" required>
-                            <option value="">Choose a grade</option>
-
-                            <optgroup label="Elementary">
-                                <option value="grade_1">Grade 1</option>
-                                <option value="grade_2">Grade 2</option>
-                                <option value="grade_3">Grade 3</option>
-                                <option value="grade_4">Grade 4</option>
-                                <option value="grade_5">Grade 5</option>
-                            </optgroup>
-
-                            <optgroup label="Middle">
-                                <option value="grade_6">Grade 6</option>
-                                <option value="grade_7">Grade 7</option>
-                                <option value="grade_8">Grade 8</option>
-                            </optgroup>
-
-                            <optgroup label="High">
-                                <option value="grade_9">Grade 9</option>
-                                <option value="grade_10">Grade 10</option>
-                                <option value="grade_11">Grade 11</option>
-                                <option value="grade_12">Grade 12</option>
-                            </optgroup>
-                        </select>
+                        <label for="email">Email</label>
+                        <input type="email" name="email" id="email" placeholder="you@example.com" autocomplete="email" required>
                     </div>
                     <div>
-                        <label for="message">Your message ...</label>
-                        <textarea id="message" name="message" rows="5" minlength="10" maxlength="1000" placeholder="Hello, I would like to discuss my child's recent grades and schedule a meeting." required></textarea>
+                        <label for="phone_number">Phone number</label>
+                        <input type="tel" name="phone_number" id="phone_number" placeholder="(123) 456-7890" autocomplete="tel" required>
                     </div>
                     <div>
-                        <label for="attachments">
-                            Attach Documents (optional, PDF or images, max 5 MB each)
-                        </label>
-
-                        <input
-                            type="file"
-                            id="attachments"
-                            name="attachments"
-                            accept=".pdf,image/*"
-                            multiple
-                        >
+                        <label for="portfolio_url">Website URL</label>
+                        <input type="url" id="portfolio_url" name="portfolio_url" placeholder="https://yoursite.com" autocomplete="url">
                     </div>
-                    <div>
-                        <button type="submit">
-                            Send Message
-                        </button>
-
-                        <button
-                            type="submit"
-                            formaction="/contact/draft"
-                            formnovalidate>
-                            Save Draft
-                        </button>
-                    </div>
-                </form>
-            </section>
-        </main>
-        
-        <footer>
-            <p id="github">My code lives on <em><a href="https://github.com/Ammar-Algaithy">my GitHub</a></em>.</p>
-            <p>© 2026 Ammar Algaithy</p>
-        </footer>
-    </body>
+                </fieldset>
+ 
+                <fieldset>
+                    <legend>Who are you?</legend>
+                    <input type="radio" id="role_parent" name="role" value="parent" required>
+                    <label for="role_parent">Parent</label>
+                    <input type="radio" id="role_student" name="role" value="student">
+                    <label for="role_student">Student</label>
+                    <input type="radio" id="role_teacher" name="role" value="teacher">
+                    <label for="role_teacher">Teacher</label>
+                </fieldset>
+ 
+                <fieldset>
+                    <legend>Best way to reach you?</legend>
+                    <input type="checkbox" id="contact_methods_text_message" name="contact_methods" value="text_message">
+                    <label for="contact_methods_text_message">Text message</label>
+                    <input type="checkbox" id="contact_methods_email" name="contact_methods" value="email">
+                    <label for="contact_methods_email">Email</label>
+                    <input type="checkbox" id="contact_methods_phone_call" name="contact_methods" value="phone_call">
+                    <label for="contact_methods_phone_call">Phone call</label>
+                </fieldset>
+ 
+                <div>
+                    <input type="checkbox" id="agree_contact" name="agree_contact" value="yes" required>
+                    <label for="agree_contact">I agree to be contacted by the school</label>
+                </div>
+ 
+                <div>
+                    <label for="student_grade">Student's grade</label>
+                    <select id="student_grade" name="student_grade" required>
+                        <option value="">Choose a grade</option>
+                        <optgroup label="Elementary">
+                            <option value="grade_1">Grade 1</option>
+                            <option value="grade_2">Grade 2</option>
+                            <option value="grade_3">Grade 3</option>
+                            <option value="grade_4">Grade 4</option>
+                            <option value="grade_5">Grade 5</option>
+                        </optgroup>
+                        <optgroup label="Middle">
+                            <option value="grade_6">Grade 6</option>
+                            <option value="grade_7">Grade 7</option>
+                            <option value="grade_8">Grade 8</option>
+                        </optgroup>
+                        <optgroup label="High">
+                            <option value="grade_9">Grade 9</option>
+                            <option value="grade_10">Grade 10</option>
+                            <option value="grade_11">Grade 11</option>
+                            <option value="grade_12">Grade 12</option>
+                        </optgroup>
+                    </select>
+                </div>
+ 
+                <div>
+                    <label for="message">Your message</label>
+                    <textarea id="message" name="message" rows="5" minlength="10" maxlength="1000" placeholder="Hello, I would like to discuss my child's recent grades and schedule a meeting." required></textarea>
+                </div>
+ 
+                <div>
+                    <label for="attachments">Attach documents (optional, PDF or images, max 5 MB each)</label>
+                    <input type="file" id="attachments" name="attachments" accept=".pdf,image/*" multiple>
+                </div>
+ 
+                <div>
+                    <button type="submit">Send message</button>
+                    <button type="submit" formaction="/contact/draft" formnovalidate>Save draft</button>
+                </div>
+            </form>
+        </section>
+    </main>
+ 
+    <footer>
+        <p>© 2026 ClassBridge. Built by <a href="about.html">Ammar Algaithy</a>.</p>
+    </footer>
+</body>
 </html>
+ 

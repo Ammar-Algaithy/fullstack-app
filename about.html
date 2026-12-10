@@ -3,75 +3,85 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About | Ammar Algaithy</title>
+    <title>About | ClassBridge</title>
 </head>
 <body>
-
     <header>
-        <h1>Ammar Algaithy</h1>
-        <p>Future full stack developer, building one real feature at a time.</p>
-
+        <h1>About ClassBridge</h1>
         <nav>
             <a href="index.html">Home</a>
-            <a href="#about">About</a>
-            <a href="#learning">Learning journey</a>
+            <a href="#why">Why we built it</a>
+            <a href="#builder">The builder</a>
+            <a href="#roadmap">Roadmap</a>
             <a href="index.html#contact">Contact</a>
         </nav>
     </header>
-
+ 
     <main>
-
-        <section id="about">
-            <h2>About me</h2>
+        <section id="why">
+            <h2>Why we built it</h2>
             <p>
-                Hi, I'm Ammar. I'm learning full stack development step by step,
-                with one clear goal: to join a world-class engineering team like
-                <strong>IBM</strong> or <strong>Adobe</strong>.
-                I already know some Python and SQL, and I'm now building a school app
-                that connects teachers, students and parents.
-                I believe <em>real projects teach more than videos</em>.
+                School news is spread across emails, paper notes and different apps.
+                Parents find out about a missed assignment <em>weeks too late</em>.
+                ClassBridge puts grades, attendance and messages in <strong>one place</strong>,
+                so teachers, students and parents always see the same picture.
             </p>
-            <img src="https://github.com/Ammar-Algaithy.png" alt="Ammar Algaithy smiling, profile photo" width="200">
         </section>
-
-        <section id="learning">
-            <h2>My learning journey</h2>
-
-            <h3>What I already know</h3>
+ 
+        <section id="builder">
+            <h2>The builder</h2>
+            <img src="https://github.com/Ammar-Algaithy.png" alt="Ammar Algaithy, profile photo" width="200">
+            <p>
+                Hi, I'm Ammar, a software developer in New York with a degree in
+                Computer Science and Data Science. I build full stack apps for small
+                businesses, and I'm building ClassBridge to master modern web development
+                from the ground up.
+            </p>
+            <h3>What I've built before</h3>
             <ul>
-                <li>Python</li>
-                <li>SQL</li>
-                <li>Git and GitHub</li>
-                <li>HTML, including accessible forms</li>
+                <li><strong>NeoWasl</strong>: a price comparison marketplace for NYC small businesses</li>
+                <li><strong>SliceLine</strong>: a secure self-order kiosk with kitchen and cashier roles</li>
             </ul>
-
-            <h3>How I learn</h3>
+        </section>
+ 
+        <section id="roadmap">
+            <h2>Roadmap</h2>
             <ol>
-                <li>Learn the concept from zero</li>
-                <li>Build it myself, no copy and paste</li>
-                <li>Get it reviewed like a senior engineer would</li>
-                <li>Fix it and push it to GitHub</li>
-            </ol>
-
-            <h3>What's next</h3>
-            <ol>
-                <li>CSS</li>
-                <li>JavaScript and TypeScript</li>
-                <li>React and Next.js</li>
-                <li>Node.js, databases and deployment</li>
+                <li>Website and contact form (done)</li>
+                <li>Design and layout with CSS</li>
+                <li>Interactive pages with JavaScript and React</li>
+                <li>Accounts for teachers, students and parents</li>
+                <li>Grades, attendance and messages, saved in a real database</li>
+                <li>AI weekly summaries for parents</li>
             </ol>
         </section>
-
+ 
         <section id="subscribe">
-            <h2>Follow my progress</h2>
-            ...keep your form exactly as it is...
+            <h2>Get ClassBridge updates</h2>
+            <form action="/subscribe" method="POST">
+                <div>
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" autocomplete="email" required>
+                </div>
+                <fieldset>
+                    <legend>How often?</legend>
+                    <input type="radio" id="how_often_weekly" name="how_often" value="weekly" required>
+                    <label for="how_often_weekly">Weekly</label>
+                    <input type="radio" id="how_often_monthly" name="how_often" value="monthly">
+                    <label for="how_often_monthly">Monthly</label>
+                </fieldset>
+                <div>
+                    <input type="checkbox" id="agree_updates" name="agree_updates" value="yes" required>
+                    <label for="agree_updates">I agree to get ClassBridge updates by email</label>
+                </div>
+                <button type="submit">Subscribe</button>
+            </form>
         </section>
-
     </main>
-
+ 
     <footer>
-        <p>© 2026 Ammar Algaithy</p>
+        <p>© 2026 ClassBridge. Built by Ammar Algaithy.</p>
     </footer>
-
 </body>
 </html>
+ 
