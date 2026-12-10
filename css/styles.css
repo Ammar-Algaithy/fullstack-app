@@ -7,6 +7,22 @@ h1 {
     color: navy;
 }
 
-h2 {
+h2, h3 {
     color: darkslategray;
+}
+
+nav {
+    color: teal;
+} 
+
+.class {
+    color: dimgray;
+}
+
+footer > p {
+    color: gray;
+}
+
+input[type="email"] {
+    color: navy;
 }
